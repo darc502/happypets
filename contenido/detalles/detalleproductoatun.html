@@ -55,7 +55,10 @@
           </a>
         </li>
         <li class="elem_menu">
-          <a href="../../contenido/noticias/noticias.html">Noticias</a>
+          <a href="../../contenido/noticias/noticias.html">
+             <img src="../../images/iconos/periodico.png" alt="Productos" height="24"> 	
+             Noticias
+          </a>
         </li>
         <li class="elem_menu">
           <a href="../../contacto.html">
@@ -68,67 +71,67 @@
   </header>
 
   <!-- Contenido principal -->
- <main>
-    <div class="detalle-producto">
-  <div class="contenedor">
+<main>
+  <section class="detalle-producto">
+    <section class="contenedor">
 
-   
-    <div class="col-izquierda">
-      <div class="imagen">
-  Imagen 1<br>
-  <small>(foto del producto)</small><br>
-  <img src="../../images/gato2.jpg" alt="Foto del producto" width="200">
-</div>
+      <!-- Columna izquierda: imágenes del producto -->
+      <aside class="col-izquierda">
+        <figure class="imagen">
+          
+          <img src="../../images/gato2.jpg" alt="Foto del producto" width="200">
+        </figure>
 
-<div class="imagen">
-  Imagen 2<br>
-  <small>(ingredientes o empaque)</small><br>
-  <img src="../../images/gato2.jpg" alt="Ingredientes o empaque" width="200">
-</div>
+        <figure class="imagen">
+         
+          <img src="../../images/gato2.jpg" alt="Ingredientes o empaque" width="200">
+        </figure>
+      </aside>
+
+      <!-- Columna derecha: información nutricional -->
+      <section class="col-derecha">
+        <article class="bloque">
+          <h2>Composición:</h2>
+          <ul>
+            <li>Atún</li>
+            <li>Carne de pollo</li>
+            <li>Subproductos del pescado</li>
+            <li>Vitaminas y minerales</li>
+            <li>Extracto de yuca</li>
+          </ul>
+          <p><em>*Ingredientes naturales</em></p>
+        </article>
+
+        <article class="bloque">
+          <h2>Componentes Analíticos:</h2>
+          <ul>
+            <li>Proteína: 10%</li>
+            <li>Grasa: 4%</li>
+            <li>Fibra: 0.3%</li>
+            <li>Humedad: 82%</li>
+            <li>Cenizas: 2%</li>
+          </ul>
+        </article>
+
+        <article class="bloque">
+          <h2>Aditivos:</h2>
+          <ul>
+            <li>Vitamina A: 2500 IU</li>
+            <li>Vitamina D3: 200 IU</li>
+            <li>Vitamina E: 30 mg</li>
+            <li>Taurina: 600 mg</li>
+          </ul>
+        </article>
+      </section>
+    </section>
+
+    <!-- Navegación de regreso -->
+    <div class="volver"> <!-- aqui me veo obligado a usar div porque crea un efecto raro una linea continua ademas del boton -->
+      <a href="../productos.html">⬅ Volver a productos</a>
     </div>
-
-    <div class="col-derecha">
-      <div class="bloque">
-        <h2>Composición:</h2>
-        <ul>
-          <li>Atún</li>
-          <li>Carne de pollo</li>
-          <li>Subproductos del pescado</li>
-          <li>Vitaminas y minerales</li>
-          <li>Extracto de yuca</li>
-        </ul>
-        <p><em>*Ingredientes naturales</em></p>
-      </div>
-
-      <div class="bloque">
-        <h2>Componentes Analíticos:</h2>
-        <ul>
-          <li>Proteína: 10%</li>
-          <li>Grasa: 4%</li>
-          <li>Fibra: 0.3%</li>
-          <li>Humedad: 82%</li>
-          <li>Cenizas: 2%</li>
-        </ul>
-      </div>
-
-      <div class="bloque">
-        <h2>Aditivos:</h2>
-        <ul>
-          <li>Vitamina A: 2500 IU</li>
-          <li>Vitamina D3: 200 IU</li>
-          <li>Vitamina E: 30 mg</li>
-          <li>Taurina: 600 mg</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-
-  <!-- Botón de regreso -->
-  <div class="volver">
-    <a href="../productos.html">⬅ Volver a productos</a>
-  </div>
-  </div>
+  </section>
 </main>
+
   <!-- Pie de página -->
   <footer>
     <section id="foot_izq">

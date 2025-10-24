@@ -298,6 +298,7 @@ footer #foot_der{
   border-radius: 6px;
   text-decoration: none;
   transition: background 0.3s;
+  border: none;
 }
 
 .detalle-producto .volver a:hover {
@@ -634,6 +635,75 @@ footer #foot_der{
     }
   }
 
+
+  .form-contacto {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+fieldset {
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+legend {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.campo {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.campo label {
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+.campo input,
+.campo textarea {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.grupo-checks {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.check {
+  font-size: 0.95rem;
+}
+
+.boton-enviar {
+  display: inline-block;
+  background-color: #5b9bd5;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  text-align: center;
+  transition: background-color 0.3s ease;
+  margin-top: 20px;
+}
+
+.boton-enviar:hover {
+  background-color: #4178b8;
+  }
+  
 
 
   

@@ -43,7 +43,7 @@
     <nav>
       <ul id="menu">
         <li class="elem_menu">
-          <a href="contenido/index.html">
+          <a href="index.html">
             <img src="images/iconos/casa-de-perro.png" alt="Inicio" height="24">
             Inicio
           </a>
@@ -55,7 +55,11 @@
           </a>
         </li>
         <li class="elem_menu">
-          <a href="contenido/noticias/noticias.html">Noticias</a>
+		   		
+          <a href="contenido/noticias/noticias.html">
+			<img src="images/iconos/periodico.png" alt="Productos" height="24">
+			Noticias
+		  </a>
         </li>
         <li class="elem_menu">
           <a href="contacto.html">
@@ -68,62 +72,67 @@
   </header>
 
   <!-- Contenido principal -->
-  <main>
-     <section class="contacto">
-		<p>
-		  <strong>Contacta con nosotros:</strong><br>
-		  ¿Tienes dudas sobre nuestros productos?<br>
-		  ¿Necesitas asesoramiento para tu mascota?<br>
-		  ¡Estamos aquí para ayudarte!
-		</p>
-	
-		<form method="post" class="form-contacto">
-		  <div class="campo">
-		    <label for="iptNombre">Nombre:</label>
-		    <input type="text" id="iptNombre" name="nombre" required>
-		  </div>
-	  
-		  <div class="campo">
-		    <label for="iptEmail">Email:</label>
-		    <input type="email" id="iptEmail" name="email" required>
-		  </div>
-	  
-		  <div class="campo">
-		    <label for="iptTelefono">Teléfono:</label>
-		    <input type="tel" id="iptTelefono" name="telefono">
-		  </div>
-	  
-		  <div class="campo">
-		    <label for="iptAsunto">Asunto:</label>
-		    <input type="text" id="iptAsunto" name="asunto">
-		  </div>
-	  
-		  <div class="campo">
-		    <label for="iptMensaje">Mensaje:</label>
-		    <textarea id="iptMensaje" name="mensaje" rows="4" required></textarea>
-		  </div>
-	  
-		  <!-- Bloque de checkboxes alineado con los inputs -->
-		  <div class="campo checks">
-		    <label></label> <!-- espacio vacío para alinear -->
-		    <div class="grupo-checks">
-		      <label class="check">
-		        <input type="checkbox" name="privacidad" required>
-		        He leído y acepto la política de privacidad *
-		      </label>
-		  
-		      <label class="check">
-		        <input type="checkbox" name="ofertas">
-		        Deseo recibir ofertas y novedades por email
-		      </label>
-		    </div>
-		  </div>
-	  
-		 <a href="index.html" class="boton-enviar">Enviar</a>
-		</form>
-	</section>
+ <main>
+  <section class="contacto">
+  
+      <h2>Contacta con nosotros</h2>
+      <p>
+        ¿Tienes dudas sobre nuestros productos?<br>
+        ¿Necesitas asesoramiento para tu mascota?<br>
+        ¡Estamos aquí para ayudarte!
+      </p>
+   
 
-  </main>
+    <form method="post" class="form-contacto">
+      <fieldset>
+        <legend>Formulario de contacto</legend>
+
+        <div class="campo">
+          <label for="iptNombre">Nombre:</label>
+          <input type="text" id="iptNombre" name="nombre" required>
+        </div>
+
+        <div class="campo">
+          <label for="iptEmail">Email:</label>
+          <input type="email" id="iptEmail" name="email" required>
+        </div>
+
+        <div class="campo">
+          <label for="iptTelefono">Teléfono:</label>
+          <input type="tel" id="iptTelefono" name="telefono">
+        </div>
+
+        <div class="campo">
+          <label for="iptAsunto">Asunto:</label>
+          <input type="text" id="iptAsunto" name="asunto">
+        </div>
+
+        <div class="campo">
+          <label for="iptMensaje">Mensaje:</label>
+          <textarea id="iptMensaje" name="mensaje" rows="4" required></textarea>
+        </div>
+
+        <fieldset class="grupo-checks">
+          <legend>Preferencias</legend>
+          <label class="check">
+            <input type="checkbox" name="privacidad" required>
+            He leído y acepto la política de privacidad *
+          </label>
+
+          <label class="check">
+            <input type="checkbox" name="ofertas">
+            Deseo recibir ofertas y novedades por email
+          </label>
+        </fieldset>
+
+        <div class="campo">
+          <button type="submit" class="boton-enviar">Enviar</button>
+        </div>
+      </fieldset>
+    </form>
+  </section>
+</main>
+
 
   <!-- Pie de página -->
   <footer>
